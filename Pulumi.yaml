@@ -1,0 +1,3 @@
+name: guestbook-monitoring
+runtime: nodejs
+description: Kubernetes Guestbook application with Prometheus + Grafana monitoring, deployed with Pulumi

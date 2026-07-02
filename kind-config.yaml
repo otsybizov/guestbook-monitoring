@@ -1,0 +1,10 @@
+# Local test cluster config: maps the Grafana NodePort (32000) and the
+# guestbook frontend NodePort (32080, optional) to localhost.
+kind: Cluster
+apiVersion: kind.x-k8s.io/v1alpha4
+nodes:
+  - role: control-plane
+    extraPortMappings:
+      - containerPort: 32000
+        hostPort: 32000
+        protocol: TCP
